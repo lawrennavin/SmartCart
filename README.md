@@ -31,5 +31,6 @@ You can test SmartCart directly on an Android device without installing Android 
 ## Running from Source
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/lawrennavin/SmartCart.git](https://github.com/lawrennavin/SmartCart.git)
+  git clone https://github.com/lawrennavin/SmartCart.git
+
 
